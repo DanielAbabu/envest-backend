@@ -1,0 +1,20 @@
+{% extends 'base.html' %} {% block title %}Envest Content{% endblock %} {% block
+content %}
+<h1 class="text-3xl font-bold mb-4">Our Work</h1>
+<div class="grid grid-cols-1 gap-4">
+  {% for content in contents %}
+  <div class="bg-white p-4 rounded shadow">
+    <h2 class="text-xl font-semibold">
+      <a
+        href="{% url 'content_detail' content.id %}"
+        class="text-blue-600 hover:underline"
+        >{{ content.title }}</a
+      >
+    </h2>
+    <p class="text-gray-600">{{ content.subtitle }}</p>
+  </div>
+  {% empty %}
+  <p>No content available.</p>
+  {% endfor %}
+</div>
+{% endblock %}

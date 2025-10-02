@@ -1,0 +1,26 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+*.db
+*.sqlite3
+*.log
+
+# Static files
+static/
+media/
+# Environment variables file
+.env
+
+# Credentials file
+service_account.json
